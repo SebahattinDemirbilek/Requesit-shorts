@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "Closed a tab by accident?", "accent": "Get it back in 1 second.", "sub": "3 browser tricks that save you time every day."},
+  "points": [
+    {"tag": "Tip 1", "title": "Reopen your", "accent": "last closed tab", "body": "Works in Chrome, Edge and Firefox. On a Mac, use Cmd instead of Ctrl.", "visual": {"type": "keys", "keys": ["Ctrl", "Shift", "T"]}},
+    {"tag": "Tip 2", "title": "Jump straight to", "accent": "the address bar", "body": "Start typing your search right away, no clicking needed.", "visual": {"type": "keys", "keys": ["Ctrl", "L"]}},
+    {"tag": "Tip 3", "title": "Find any word", "accent": "on the page", "body": "Perfect for long pages, manuals and terms & conditions.", "visual": {"type": "keys", "keys": ["Ctrl", "F"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 browser shortcuts that save you time every day #shorts", "description": "Reopen a closed tab, jump to the address bar and find any word on a page: 3 shortcuts for Chrome, Edge and Firefox.\n\nA new IT tip every weekday from RequesIT.\n\n#ittips #shortcuts #chrome #productivity #shorts", "tags": ["it tips", "keyboard shortcuts", "chrome", "browser", "productivity"]}
+}
