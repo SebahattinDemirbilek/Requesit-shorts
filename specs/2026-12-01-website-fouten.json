@@ -1,0 +1,11 @@
+{
+  "tag": "Website-tip",
+  "hook": {"title": "Bezoekers op je site, maar", "accent": "geen aanvragen?", "sub": "Dit zijn de 3 meest gemaakte fouten."},
+  "points": [
+    {"tag": "Fout 1", "title": "Geen duidelijke", "accent": "actieknop", "body": "Zet één grote knop bovenaan. Bezoekers gaan niet zoeken.", "visual": {"type": "button", "label": "Plan een afspraak →"}},
+    {"tag": "Fout 2", "title": "Een", "accent": "trage website", "body": "Laadt je site langer dan 3 seconden? Dan haakt een groot deel af.", "visual": {"type": "counter", "from": 6.4, "to": 1.1, "unit": "s", "decimals": 1}},
+    {"tag": "Fout 3", "title": "Niet gemaakt voor", "accent": "mobiel", "body": "", "visual": {"type": "phone", "side": "De meeste bezoekers zitten op hun telefoon. Test je site daar eerst."}}
+  ],
+  "cta": {"tag": "Gratis check", "title": "Hoe scoort", "accent": "jouw website?", "sub": "Vraag een gratis websitescan aan.", "button": "requesit.nl"},
+  "youtube": {"title": "3 fouten waardoor je website geen klanten oplevert #shorts", "description": "Wel bezoekers op je website, maar geen aanvragen? Dit zijn de 3 meest gemaakte fouten.\n\nBenieuwd hoe jouw website scoort? Vraag een gratis websitescan aan via www.requesit.nl\n\n#website #webshop #onlinemarketing #ondernemen #shorts", "tags": ["website", "webshop", "online marketing", "ondernemen", "website tips"]}
+}

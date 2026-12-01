@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="nl"><head><meta charset="utf-8">
+<style>
+*{box-sizing:border-box;margin:0}
+body{width:1080px;height:1920px;background:#0B0B0B;font-family:'Inter Display','Inter',sans-serif;color:#fff;overflow:hidden}
+.s{position:absolute;inset:0;padding:150px 90px;display:flex;flex-direction:column;justify-content:center;gap:48px;opacity:0}
+.tag{font-size:40px;font-weight:600;letter-spacing:.12em;text-transform:uppercase;color:#D9703D}
+h1{font-size:90px;line-height:1.04;font-weight:800;letter-spacing:-.02em}
+h2{font-size:88px;line-height:1.04;font-weight:800;letter-spacing:-.02em}
+p{font-size:46px;line-height:1.3;color:#C9C9C9;font-weight:500}
+.o{color:#D9703D}
+.card{background:#1A1A1A;border-radius:40px;padding:56px;display:flex;flex-direction:column;gap:28px}
+.btn{align-self:flex-start;background:#D9703D;color:#0B0B0B;font-weight:800;font-size:48px;padding:30px 54px;border-radius:999px}
+.bar{height:26px;border-radius:13px;background:#2A2A2A;overflow:hidden}
+.fill{height:100%;background:#D9703D;width:0}
+.num{font-size:150px;font-weight:800;font-variant-numeric:tabular-nums}
+.row{display:flex;gap:40px;align-items:flex-end}
+.ph{width:300px;height:560px;border:10px solid #3A3A3A;border-radius:56px;padding:30px;display:flex;flex-direction:column;gap:20px;flex:none}
+.ln{height:26px;border-radius:13px;background:#3A3A3A}
+.chk{display:flex;gap:28px;align-items:center;font-size:46px;font-weight:600}
+.box{width:64px;height:64px;border-radius:18px;border:6px solid #3A3A3A;flex:none;display:flex;align-items:center;justify-content:center;font-size:40px;color:#0B0B0B}
+.bars{display:flex;gap:48px;align-items:flex-end;height:420px}
+.bcol{flex:1;display:flex;flex-direction:column;gap:18px;align-items:stretch;justify-content:flex-end;height:100%}
+.bv{border-radius:24px 24px 8px 8px;background:#3A3A3A;height:0}
+.bl{font-size:38px;color:#C9C9C9;font-weight:600;text-align:center}
+.prog{position:absolute;left:90px;right:90px;top:90px;display:flex;gap:14px}
+.prog div{flex:1;height:10px;border-radius:5px;background:#2A2A2A;overflow:hidden}
+.prog i{display:block;height:100%;background:#D9703D;width:0}
+</style></head><body>
+<div class="prog" id="prog"></div>
+<div id="root"></div>
+<script>
+const SPEC = window.SPEC;
+const esc = (s) => String(s ?? '').replace(/[&<>"]/g, (c) => ({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;'}[c]));
+const head = (tag, cls, o) => `<${tag} class="${cls||''}">${esc(o.title)} <span class="o">${esc(o.accent)}</span></${tag}>`;
+const fmt = (v, d) => v.toFixed(d ?? 0).replace('.', ',');
+
+function visual(v, i) {
+  if (!v) return '';
+  if (v.type === 'button') return `<div class="card"><div class="ln" style="width:80%"></div><div class="ln" style="width:60%"></div><div class="ln" style="width:70%"></div><div class="btn" id="v${i}">${esc(v.label)}</div></div>`;
+  if (v.type === 'counter') return `<div class="card"><div class="num"><span id="v${i}">${fmt(v.from, v.decimals)}</span>${esc(v.unit||'')}</div><div class="bar"><div class="fill" id="v${i}f"></div></div></div>`;
+  if (v.type === 'phone') return `<div class="row"><div class="ph" id="v${i}p"><div class="ln" style="width:100%;height:120px;border-radius:20px"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:85%"></div><div class="ln" id="v${i}" style="margin-top:auto;height:70px;background:#D9703D;border-radius:35px;opacity:0"></div></div><p style="flex:1">${esc(v.side)}</p></div>`;
+  if (v.type === 'checklist') return `<div class="card">${(v.items||[]).slice(0,4).map((it,k)=>`<div class="chk"><div class="box" id="v${i}c${k}"></div><span>${esc(it)}</span></div>`).join('')}</div>`;
+  if (v.type === 'bars') return `<div class="card"><div class="bars"><div class="bcol"><div class="bv" id="v${i}a"></div><div class="bl">${esc(v.labelBefore)}</div></div><div class="bcol"><div class="bv" id="v${i}b" style="background:#D9703D"></div><div class="bl">${esc(v.labelAfter)}</div></div></div></div>`;
+  return '';
+}
+
+const scenes = [];
+scenes.push(`<div class="tag">${esc(SPEC.tag)}</div>${head('h1','',SPEC.hook)}<p>${esc(SPEC.hook.sub)}</p>`);
+SPEC.points.forEach((pt, i) => scenes.push(`<div class="tag">${esc(pt.tag)}</div>${head('h2','',pt)}${visual(pt.visual, i)}${pt.visual && pt.visual.type==='phone' ? '' : `<p>${esc(pt.body)}</p>`}`));
+scenes.push(`<div class="tag">${esc(SPEC.cta.tag||'Gratis check')}</div>${head('h2','',SPEC.cta)}<p>${esc(SPEC.cta.sub)}</p><div class="btn" style="font-size:54px">${esc(SPEC.cta.button||'requesit.nl')}</div>`);
+document.getElementById('root').innerHTML = scenes.map((h, i) => `<div class="s" id="s${i}">${h}</div>`).join('');
+document.getElementById('prog').innerHTML = scenes.map((_, i) => `<div><i id="p${i}"></i></div>`).join('');
+
+const N = scenes.length, LEN = 3;
+window.DURATION = N * LEN;
+const cl = (x) => Math.max(0, Math.min(1, x)), ease = (x) => 1 - Math.pow(1 - cl(x), 3);
+const $ = (id) => document.getElementById(id);
+
+function animVisual(v, i, t) {
+  if (!v) return;
+  const a = (i + 1) * LEN;
+  if (v.type === 'button') { const k = ease((t - a - 1) / .5); $('v'+i).style.transform = `scale(${.6+.4*k})`; $('v'+i).style.opacity = k; }
+  if (v.type === 'counter') { const r = ease((t - a - .8) / 1.6); $('v'+i).textContent = fmt(v.from + (v.to - v.from) * r, v.decimals); const mx = Math.max(Math.abs(v.from), Math.abs(v.to)) || 1; $('v'+i+'f').style.width = (Math.abs(v.from + (v.to - v.from) * r) / mx * 100) + '%'; }
+  if (v.type === 'phone') { const on = t > a + 1.2; $('v'+i).style.opacity = ease((t - a - 1.2) / .5); $('v'+i+'p').style.borderColor = on ? '#D9703D' : '#3A3A3A'; }
+  if (v.type === 'checklist') (v.items||[]).slice(0,4).forEach((_, k) => { const on = t > a + .8 + k * .45; const b = $('v'+i+'c'+k); b.style.background = on ? '#D9703D' : 'transparent'; b.style.borderColor = on ? '#D9703D' : '#3A3A3A'; b.textContent = on ? '✓' : ''; });
+  if (v.type === 'bars') { const r = ease((t - a - .7) / 1.4); const mx = Math.max(v.before, v.after) || 1; $('v'+i+'a').style.height = (v.before / mx * 320 * r) + 'px'; $('v'+i+'b').style.height = (v.after / mx * 320 * ease((t - a - 1.2) / 1.4)) + 'px'; }
+}
+
+window.render = function (t) {
+  for (let i = 0; i < N; i++) {
+    const a = i * LEN, b = a + LEN, el = $('s'+i);
+    const fi = ease((t - a) / .35), fo = i === N - 1 ? 1 : 1 - cl((t - (b - .25)) / .25);
+    el.style.opacity = Math.min(fi, fo); el.style.transform = `translateY(${(1 - fi) * 60}px)`;
+    $('p'+i).style.width = (cl((t - a) / LEN) * 100) + '%';
+  }
+  SPEC.points.forEach((pt, i) => animVisual(pt.visual, i, t));
+};
+render(0);
+</script></body></html>
