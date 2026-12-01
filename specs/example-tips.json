@@ -1,0 +1,11 @@
+{
+  "tag": "IT-tip",
+  "hook": {"title": "Per ongeluk een tabblad gesloten?", "accent": "Zo krijg je 'm terug.", "sub": "3 browsertrucs die je elke dag tijd besparen."},
+  "points": [
+    {"tag": "Tip 1", "title": "Heropen je", "accent": "laatste tabblad", "body": "Werkt in Chrome, Edge en Firefox. Op een Mac: Cmd in plaats van Ctrl.", "visual": {"type": "keys", "keys": ["Ctrl", "Shift", "T"]}},
+    {"tag": "Tip 2", "title": "Spring direct naar", "accent": "de adresbalk", "body": "Typ meteen je zoekopdracht, zonder te klikken.", "visual": {"type": "keys", "keys": ["Ctrl", "L"]}},
+    {"tag": "Tip 3", "title": "Vind elk woord", "accent": "op de pagina", "body": "Handig in lange pagina's, handleidingen en voorwaarden.", "visual": {"type": "keys", "keys": ["Ctrl", "F"]}}
+  ],
+  "cta": {"tag": "Meer tips?", "title": "Volg voor", "accent": "dagelijkse IT-tips", "sub": "Elke werkdag een nieuwe tip.", "button": "Abonneer"},
+  "youtube": {"title": "3 browsertrucs die je elke dag tijd besparen #shorts", "description": "Gesloten tabblad terughalen, direct naar de adresbalk en zoeken op een pagina: 3 sneltoetsen voor Chrome, Edge en Firefox.\n\nElke werkdag een nieuwe IT-tip van RequesIT.\n\n#ittips #sneltoetsen #chrome #productiviteit #shorts", "tags": ["it tips", "sneltoetsen", "chrome", "browser", "productiviteit"]}
+}

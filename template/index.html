@@ -41,6 +41,7 @@ function visual(v, i) {
   if (v.type === 'counter') return `<div class="card"><div class="num"><span id="v${i}">${fmt(v.from, v.decimals)}</span>${esc(v.unit||'')}</div><div class="bar"><div class="fill" id="v${i}f"></div></div></div>`;
   if (v.type === 'phone') return `<div class="row"><div class="ph" id="v${i}p"><div class="ln" style="width:100%;height:120px;border-radius:20px"></div><div class="ln"></div><div class="ln" style="width:70%"></div><div class="ln" style="width:85%"></div><div class="ln" id="v${i}" style="margin-top:auto;height:70px;background:#D9703D;border-radius:35px;opacity:0"></div></div><p style="flex:1">${esc(v.side)}</p></div>`;
   if (v.type === 'checklist') return `<div class="card">${(v.items||[]).slice(0,4).map((it,k)=>`<div class="chk"><div class="box" id="v${i}c${k}"></div><span>${esc(it)}</span></div>`).join('')}</div>`;
+  if (v.type === 'keys') return `<div class="card" style="flex-direction:row;flex-wrap:wrap;align-items:center;gap:24px">${(v.keys||[]).map((k,j)=>`${j?'<span style="font-size:60px;font-weight:800;color:#777">+</span>':''}<div id="v${i}k${j}" style="min-width:150px;padding:34px 40px;border-radius:28px;background:#2A2A2A;border-bottom:12px solid #000;font-size:64px;font-weight:800;text-align:center">${esc(k)}</div>`).join('')}</div>`;
   if (v.type === 'bars') return `<div class="card"><div class="bars"><div class="bcol"><div class="bv" id="v${i}a"></div><div class="bl">${esc(v.labelBefore)}</div></div><div class="bcol"><div class="bv" id="v${i}b" style="background:#D9703D"></div><div class="bl">${esc(v.labelAfter)}</div></div></div></div>`;
   return '';
 }
@@ -64,6 +65,7 @@ function animVisual(v, i, t) {
   if (v.type === 'counter') { const r = ease((t - a - .8) / 1.6); $('v'+i).textContent = fmt(v.from + (v.to - v.from) * r, v.decimals); const mx = Math.max(Math.abs(v.from), Math.abs(v.to)) || 1; $('v'+i+'f').style.width = (Math.abs(v.from + (v.to - v.from) * r) / mx * 100) + '%'; }
   if (v.type === 'phone') { const on = t > a + 1.2; $('v'+i).style.opacity = ease((t - a - 1.2) / .5); $('v'+i+'p').style.borderColor = on ? '#D9703D' : '#3A3A3A'; }
   if (v.type === 'checklist') (v.items||[]).slice(0,4).forEach((_, k) => { const on = t > a + .8 + k * .45; const b = $('v'+i+'c'+k); b.style.background = on ? '#D9703D' : 'transparent'; b.style.borderColor = on ? '#D9703D' : '#3A3A3A'; b.textContent = on ? '✓' : ''; });
+  if (v.type === 'keys') (v.keys||[]).forEach((_, j) => { const on = t > a + .8 + j * .35; const k = $('v'+i+'k'+j); k.style.background = on ? '#D9703D' : '#2A2A2A'; k.style.color = on ? '#0B0B0B' : '#fff'; k.style.transform = on ? 'translateY(8px)' : 'none'; k.style.borderBottomWidth = on ? '4px' : '12px'; });
   if (v.type === 'bars') { const r = ease((t - a - .7) / 1.4); const mx = Math.max(v.before, v.after) || 1; $('v'+i+'a').style.height = (v.before / mx * 320 * r) + 'px'; $('v'+i+'b').style.height = (v.after / mx * 320 * ease((t - a - 1.2) / 1.4)) + 'px'; }
 }
 
