@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "Still using Print Screen?", "accent": "Try these instead.", "sub": "3 Windows shortcuts that save you time every day."},
+  "points": [
+    {"tag": "Tip 1", "title": "Screenshot", "accent": "any area", "body": "Drag to select an area. The capture is copied, ready to paste with Ctrl + V.", "visual": {"type": "keys", "keys": ["Win", "Shift", "S"]}},
+    {"tag": "Tip 2", "title": "See everything", "accent": "you copied", "body": "Clipboard history keeps your recent copies. Turn it on the first time you press it.", "visual": {"type": "keys", "keys": ["Win", "V"]}},
+    {"tag": "Tip 3", "title": "Lock your PC", "accent": "in one second", "body": "Press Win + L whenever you leave your desk to keep your screen private.", "visual": {"type": "checklist", "items": ["Coffee break", "Lunch", "Meeting", "End of the day"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 Windows shortcuts you'll use every day #shorts", "description": "Take a screenshot of any area with Win+Shift+S, open your clipboard history with Win+V and lock your PC with Win+L.\n\nA new IT tip every weekday from RequesIT.\n\n#windows #shortcuts #ittips #productivity #shorts", "tags": ["windows shortcuts", "windows 11", "screenshot", "clipboard history", "it tips"]}
+}
