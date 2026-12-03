@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Security tip",
+  "hook": {"title": "Is that email real?", "accent": "Check 3 things.", "sub": "How to spot a phishing email before you click."},
+  "points": [
+    {"tag": "Tip 1", "title": "Check the", "accent": "real sender", "body": "The display name can say anything. Look at the actual email address behind it.", "visual": {"type": "phone", "side": "Name says your bank, but the address ends in a strange domain? Delete it."}},
+    {"tag": "Tip 2", "title": "Hover before", "accent": "you click", "body": "On a computer, hover over a link to see where it really goes before clicking.", "visual": {"type": "button", "label": "Hover first"}},
+    {"tag": "Tip 3", "title": "Urgency is a", "accent": "red flag", "body": "Pressure to act now is a classic trick. Go to the official website yourself.", "visual": {"type": "checklist", "items": ["\"Act now!\"", "\"Account locked\"", "\"Unpaid invoice\"", "\"Confirm password\""]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "How to spot a phishing email in 3 checks #shorts", "description": "Check the real sender address, hover over links before you click and treat urgent pressure as a red flag: 3 quick checks to spot phishing emails.\n\nA new IT tip every weekday from RequesIT.\n\n#phishing #cybersecurity #emailsecurity #ittips #shorts", "tags": ["phishing", "phishing email", "cyber security", "email security", "it tips"]}
+}
