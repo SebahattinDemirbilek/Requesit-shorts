@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Shopify tip",
+  "hook": {"title": "3 Shopify tricks", "accent": "that save hours", "sub": "Small admin habits that speed up your daily work."},
+  "points": [
+    {"tag": "Tip 1", "title": "Duplicate", "accent": "products", "body": "Open a similar product and click Duplicate. Only change what is different.", "visual": {"type": "button", "label": "Duplicate"}},
+    {"tag": "Tip 2", "title": "Use the", "accent": "bulk editor", "body": "Select several products, click Bulk edit and update them in one spreadsheet view.", "visual": {"type": "checklist", "items": ["Prices", "Inventory", "Tags", "Product type"]}},
+    {"tag": "Tip 3", "title": "Save your", "accent": "filters", "body": "Filter your orders or products once, then save it as a view to reuse anytime.", "visual": {"type": "phone", "side": "Filter by tag or status, click Save as, and it becomes a tab."}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 Shopify admin tricks that save you hours #shorts", "description": "Duplicate similar products, edit many products at once with the bulk editor and save filtered views as tabs: 3 Shopify admin tricks to work faster.\n\nA new IT tip every weekday from RequesIT.\n\n#shopify #shopifytips #ecommerce #webshop #shorts", "tags": ["shopify", "shopify tips", "shopify admin", "ecommerce", "webshop tips"]}
+}
