@@ -3,3 +3,4 @@
 - 2026-12-02 — windows-shortcuts — 3 Windows shortcuts you'll use every day #shorts
 - 2026-12-03 — spot-phishing — How to spot a phishing email in 3 checks #shorts
 - 2026-12-04 — shopify-admin-tricks — 3 Shopify admin tricks that save you hours #shorts
+- 2026-12-07 — outlook-tricks — 3 Outlook tricks for a calmer inbox #shorts

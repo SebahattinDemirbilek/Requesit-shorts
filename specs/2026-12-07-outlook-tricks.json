@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Outlook tip",
+  "hook": {"title": "Sent an email too soon?", "accent": "Outlook can fix that", "sub": "3 Outlook tricks for a calmer inbox."},
+  "points": [
+    {"tag": "Tip 1", "title": "Turn on", "accent": "Undo send", "body": "In new Outlook: Settings > Mail > Compose and reply. Pick up to 10 seconds.", "visual": {"type": "counter", "from": 0, "to": 10, "unit": "sec", "decimals": 0}},
+    {"tag": "Tip 2", "title": "Use", "accent": "Schedule send", "body": "Click the arrow next to Send and choose when your email goes out.", "visual": {"type": "button", "label": "Schedule send"}},
+    {"tag": "Tip 3", "title": "Clean up with", "accent": "Sweep", "body": "Select an email from a sender, click Sweep and clear all their mail at once.", "visual": {"type": "checklist", "items": ["Delete all from sender", "Keep only the latest", "Delete older than 10 days", "Move to a folder"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 Outlook tricks for a calmer inbox #shorts", "description": "Turn on Undo send, schedule emails to go out later and use Sweep to clear a sender's mail in one go: 3 tricks for new Outlook and Outlook on the web.\n\nA new IT tip every weekday from RequesIT.\n\n#outlook #microsoft365 #emailtips #productivity #shorts", "tags": ["outlook", "outlook tips", "microsoft 365", "email tips", "productivity"]}
+}
