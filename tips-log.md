@@ -4,3 +4,4 @@
 - 2026-12-03 — spot-phishing — How to spot a phishing email in 3 checks #shorts
 - 2026-12-04 — shopify-admin-tricks — 3 Shopify admin tricks that save you hours #shorts
 - 2026-12-07 — outlook-tricks — 3 Outlook tricks for a calmer inbox #shorts
+- 2026-12-08 — search-console-checks — 3 free Google Search Console checks for your website #shorts

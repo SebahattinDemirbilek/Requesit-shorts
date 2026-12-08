@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Google tip",
+  "hook": {"title": "Is Google finding", "accent": "your website?", "sub": "3 free Google Search Console checks."},
+  "points": [
+    {"tag": "Tip 1", "title": "Open the", "accent": "Performance report", "body": "See which searches show your site, with clicks and impressions per query.", "visual": {"type": "counter", "from": 0, "to": 320, "unit": " clicks", "decimals": 0}},
+    {"tag": "Tip 2", "title": "Submit your", "accent": "sitemap", "body": "Under Sitemaps, add your sitemap URL and click Submit so Google finds every page.", "visual": {"type": "button", "label": "Submit"}},
+    {"tag": "Tip 3", "title": "Use", "accent": "URL Inspection", "body": "Paste a new page's URL, then click Request indexing to get it crawled sooner.", "visual": {"type": "checklist", "items": ["Paste the page URL", "Check index status", "Click Request indexing"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 free Google Search Console checks for your website #shorts", "description": "Check which searches bring visitors in the Performance report, submit your sitemap and use URL Inspection to request indexing for new pages.\n\nA new IT tip every weekday from RequesIT.\n\n#googlesearchconsole #seo #websitetips #smallbusiness #shorts", "tags": ["google search console", "seo", "website tips", "sitemap", "small business"]}
+}
