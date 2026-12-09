@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Email tip",
+  "hook": {"title": "Do your emails", "accent": "land in spam?", "sub": "3 DNS records every business domain needs."},
+  "points": [
+    {"tag": "Step 1", "title": "Add one", "accent": "SPF record", "body": "A DNS TXT record listing which servers may send email for your domain.", "visual": {"type": "checklist", "items": ["Starts with v=spf1", "Only one per domain", "Include your mail host"]}},
+    {"tag": "Step 2", "title": "Turn on", "accent": "DKIM signing", "body": "Enable DKIM in your email admin and add the DNS records it gives you.", "visual": {"type": "button", "label": "Enable DKIM"}},
+    {"tag": "Step 3", "title": "Publish a", "accent": "DMARC policy", "body": "Add a TXT record at _dmarc.yourdomain. Start with p=none to monitor first.", "visual": {"type": "checklist", "items": ["Host: _dmarc", "v=DMARC1; p=none", "Add a rua= report address", "Then move to quarantine"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "Emails landing in spam? Set up SPF, DKIM and DMARC #shorts", "description": "Add one SPF record, turn on DKIM signing in your email admin and publish a DMARC policy starting with p=none, so your business emails reach the inbox.\n\nA new IT tip every weekday from RequesIT.\n\n#emailtips #dmarc #spf #smallbusiness #shorts", "tags": ["email deliverability", "spf", "dkim", "dmarc", "small business"]}
+}
