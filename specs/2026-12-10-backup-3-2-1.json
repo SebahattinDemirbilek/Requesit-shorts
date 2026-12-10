@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "One broken laptop", "accent": "can wipe out your work", "sub": "Protect your files with the 3-2-1 backup rule."},
+  "points": [
+    {"tag": "Step 1", "title": "Keep", "accent": "3 copies", "body": "Your original plus two backups, so one failure never wipes out your files.", "visual": {"type": "counter", "from": 1, "to": 3, "unit": " copies", "decimals": 0}},
+    {"tag": "Step 2", "title": "On 2 different", "accent": "storage types", "body": "For example an external drive plus cloud storage, not two folders on one disk.", "visual": {"type": "checklist", "items": ["Original on your PC", "External drive or NAS", "Cloud backup"]}},
+    {"tag": "Step 3", "title": "Keep 1 copy", "accent": "off-site", "body": "Fire, theft or ransomware can't reach a backup stored somewhere else.", "visual": {"type": "button", "label": "Test a restore"}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "The 3-2-1 backup rule every small business needs #shorts", "description": "Keep 3 copies of your data, on 2 different storage types, with 1 copy off-site. The simple backup rule that protects you against crashes, theft and ransomware.\n\nA new IT tip every weekday from RequesIT.\n\n#backup #ittips #cybersecurity #smallbusiness #shorts", "tags": ["backup", "3-2-1 backup rule", "it tips", "cybersecurity", "small business"]}
+}
