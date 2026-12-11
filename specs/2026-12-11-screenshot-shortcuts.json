@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "Stop photographing", "accent": "your screen.", "sub": "3 built-in screenshot tricks for Windows and Mac."},
+  "points": [
+    {"tag": "Tip 1", "title": "Snip any area", "accent": "on Windows", "body": "Drag over what you need. It's copied, so just paste it with Ctrl+V.", "visual": {"type": "keys", "keys": ["Win", "Shift", "S"]}},
+    {"tag": "Tip 2", "title": "Grab an area", "accent": "on a Mac", "body": "Drag to select. The screenshot lands on your desktop by default.", "visual": {"type": "keys", "keys": ["Cmd", "Shift", "4"]}},
+    {"tag": "Tip 3", "title": "Record your", "accent": "screen too", "body": "Show a problem instead of explaining it. Both systems have it built in.", "visual": {"type": "checklist", "items": ["Mac: Cmd + Shift + 5", "Win 11: Snipping Tool", "Choose Record", "Send the clip"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 screenshot shortcuts for Windows and Mac #shorts", "description": "Snip any area on Windows with Win+Shift+S, grab part of the screen on a Mac with Cmd+Shift+4, and record your screen with Cmd+Shift+5 or the Snipping Tool.\n\nA new IT tip every weekday from RequesIT.\n\n#ittips #screenshot #windows #mac #shorts", "tags": ["it tips", "screenshot", "windows shortcuts", "mac shortcuts", "screen recording"]}
+}

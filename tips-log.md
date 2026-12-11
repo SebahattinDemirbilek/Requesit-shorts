@@ -7,3 +7,4 @@
 - 2026-12-08 — search-console-checks — 3 free Google Search Console checks for your website #shorts
 - 2026-12-09 — email-spam-dns — Emails landing in spam? Set up SPF, DKIM and DMARC #shorts
 - 2026-12-10 — backup-3-2-1 — The 3-2-1 backup rule every small business needs #shorts
+- 2026-12-11 — screenshot-shortcuts — 3 screenshot shortcuts for Windows and Mac #shorts
