@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "WordPress tip",
+  "hook": {"title": "New WordPress site?", "accent": "Check these 3 settings.", "sub": "Quick wins for Google, clean links and safety."},
+  "points": [
+    {"tag": "Tip 1", "title": "Let Google", "accent": "find your site", "body": "Settings > Reading: untick \"Discourage search engines\" and save.", "visual": {"type": "checklist", "items": ["Settings > Reading", "Search engine visibility", "Untick the box", "Save Changes"]}},
+    {"tag": "Tip 2", "title": "Use clean", "accent": "permalinks", "body": "Settings > Permalinks: choose \"Post name\" for short, readable URLs.", "visual": {"type": "button", "label": "Post name"}},
+    {"tag": "Tip 3", "title": "Auto-update", "accent": "your plugins", "body": "On the Plugins page, click \"Enable auto-updates\" for plugins you trust.", "visual": {"type": "button", "label": "Enable auto-updates"}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 WordPress settings to check on every new site #shorts", "description": "Make sure search engines can index your site, switch to clean Post name permalinks and turn on auto-updates for trusted plugins.\n\nA new IT tip every weekday from RequesIT.\n\n#wordpress #website #seo #webdesign #shorts", "tags": ["wordpress", "wordpress settings", "permalinks", "website tips", "seo"]}
+}
