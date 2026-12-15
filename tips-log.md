@@ -9,3 +9,4 @@
 - 2026-12-10 — backup-3-2-1 — The 3-2-1 backup rule every small business needs #shorts
 - 2026-12-11 — screenshot-shortcuts — 3 screenshot shortcuts for Windows and Mac #shorts
 - 2026-12-14 — wordpress-settings — 3 WordPress settings to check on every new site #shorts
+- 2026-12-15 — google-business-holidays — 3 Google Business Profile tips before the holidays #shorts

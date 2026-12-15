@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Google tip",
+  "hook": {"title": "Holidays coming?", "accent": "Update your Google profile.", "sub": "3 quick Google Business Profile wins."},
+  "points": [
+    {"tag": "Tip 1", "title": "Set your", "accent": "holiday hours", "body": "Add Special hours to your Business Profile so customers don't find a locked door.", "visual": {"type": "checklist", "items": ["Christmas Eve", "Christmas Day", "New Year's Eve", "New Year's Day"]}},
+    {"tag": "Tip 2", "title": "Reply to", "accent": "every review", "body": "Thank happy customers and answer complaints calmly. Your replies are public.", "visual": {"type": "button", "label": "Reply to review"}},
+    {"tag": "Tip 3", "title": "Share a", "accent": "post or offer", "body": "", "visual": {"type": "phone", "side": "Add an update, offer or event to your profile to show what's new this season."}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 Google Business Profile tips before the holidays #shorts", "description": "Set special holiday hours, reply to every review and share a post or offer on your Google Business Profile.\n\nA new IT tip every weekday from RequesIT.\n\n#googlebusinessprofile #localseo #smallbusiness #ittips #shorts", "tags": ["google business profile", "holiday hours", "google reviews", "local seo", "small business tips"]}
+}
