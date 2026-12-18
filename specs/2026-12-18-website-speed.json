@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Speed tip",
+  "hook": {"title": "Is your website", "accent": "too slow?", "sub": "Test and fix it in 3 free steps."},
+  "points": [
+    {"tag": "Step 1", "title": "Run a", "accent": "free speed test", "body": "Enter your URL at pagespeed.web.dev and look at the Mobile tab first.", "visual": {"type": "button", "label": "Analyze"}},
+    {"tag": "Step 2", "title": "Shrink your", "accent": "big images", "body": "Resize photos and save them as WebP with the free tool squoosh.app.", "visual": {"type": "bars", "before": 90, "after": 20, "labelBefore": "Original", "labelAfter": "WebP"}},
+    {"tag": "Step 3", "title": "Clean up,", "accent": "then retest", "body": "Remove what you don't use and run the test again.", "visual": {"type": "checklist", "items": ["Unused plugins or apps", "Old tracking scripts", "Autoplay videos"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "Is your website too slow? 3 free steps to fix it #shorts", "description": "Test your site on mobile with PageSpeed Insights, shrink big images to WebP with Squoosh, and remove plugins and scripts you don't use.\n\nA new IT tip every weekday from RequesIT.\n\n#websitespeed #pagespeed #websitetips #smallbusiness #shorts", "tags": ["website speed", "pagespeed insights", "image optimization", "webp", "website tips"]}
+}
