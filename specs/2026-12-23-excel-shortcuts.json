@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "3 Excel shortcuts", "accent": "you'll use every day", "sub": "Small tricks, big time savers in Microsoft Excel."},
+  "points": [
+    {"tag": "Tip 1", "title": "Insert", "accent": "today's date", "body": "Press Ctrl + ; in any cell. Ctrl + Shift + ; adds the current time.", "visual": {"type": "keys", "keys": ["Ctrl", ";"]}},
+    {"tag": "Tip 2", "title": "Turn a list into", "accent": "a table", "body": "Click in your list and press Ctrl + T for instant filters, sorting and styling.", "visual": {"type": "keys", "keys": ["Ctrl", "T"]}},
+    {"tag": "Tip 3", "title": "Let Excel", "accent": "fill it for you", "body": "Flash Fill: type one example next to your data, then press Ctrl + E.", "visual": {"type": "checklist", "items": ["Type one example", "Press Ctrl + E", "Excel fills the rest"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 Excel shortcuts you'll use every day #shorts", "description": "Insert today's date, turn a list into a table and let Flash Fill do the typing: 3 Excel shortcuts for Windows.\n\nA new IT tip every weekday from RequesIT.\n\n#excel #exceltips #microsoft365 #productivity #shorts", "tags": ["excel tips", "excel shortcuts", "microsoft 365", "productivity", "it tips"]}
+}
