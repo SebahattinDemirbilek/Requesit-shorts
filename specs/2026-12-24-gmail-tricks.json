@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "3 hidden Gmail features", "accent": "you should use", "sub": "Built in, free and easy to switch on."},
+  "points": [
+    {"tag": "Tip 1", "title": "Undo a sent", "accent": "email", "body": "Settings > See all settings > General: set Undo Send to up to 30 seconds.", "visual": {"type": "counter", "from": 5, "to": 30, "unit": " sec", "decimals": 0}},
+    {"tag": "Tip 2", "title": "Send it", "accent": "later", "body": "Click the arrow next to Send and pick Schedule send to choose a time.", "visual": {"type": "button", "label": "Schedule send"}},
+    {"tag": "Tip 3", "title": "Reuse your", "accent": "replies", "body": "Turn on Templates under Settings > Advanced, then save any draft as a template.", "visual": {"type": "checklist", "items": ["Settings > Advanced", "Enable Templates", "Save draft as template"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 hidden Gmail features you should use #shorts", "description": "Undo a sent email, schedule emails for later and reuse replies with templates: 3 built-in Gmail features.\n\nA new IT tip every weekday from RequesIT.\n\n#gmail #gmailtips #email #productivity #shorts", "tags": ["gmail tips", "gmail", "email tips", "productivity", "it tips"]}
+}
