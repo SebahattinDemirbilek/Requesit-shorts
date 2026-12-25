@@ -15,3 +15,4 @@
 - 2026-12-18 — website-speed — Is your website too slow? 3 free steps to fix it #shorts
 - 2026-12-23 — excel-shortcuts — 3 Excel shortcuts you'll use every day #shorts
 - 2026-12-24 — gmail-tricks — 3 hidden Gmail features you should use #shorts
+- 2026-12-25 — mac-shortcuts — 3 Mac shortcuts you'll use every day #shorts

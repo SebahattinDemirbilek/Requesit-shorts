@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "3 Mac shortcuts", "accent": "you'll use daily", "sub": "Built into macOS. No apps needed."},
+  "points": [
+    {"tag": "Tip 1", "title": "Find anything", "accent": "instantly", "body": "Open Spotlight, type a few letters and press Return to open an app or file.", "visual": {"type": "keys", "keys": ["Cmd", "Space"]}},
+    {"tag": "Tip 2", "title": "Close a frozen", "accent": "app", "body": "Press Cmd + Option + Esc, pick the app that hangs and click Force Quit.", "visual": {"type": "button", "label": "Force Quit"}},
+    {"tag": "Tip 3", "title": "Show hidden", "accent": "files", "body": "In a Finder window, press it to show hidden files. Press it again to hide them.", "visual": {"type": "keys", "keys": ["Cmd", "Shift", "."]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 Mac shortcuts you'll use every day #shorts", "description": "Find any app or file with Spotlight (Cmd+Space), close a frozen app with Cmd+Option+Esc and show hidden files in Finder with Cmd+Shift+Period.\n\nA new IT tip every weekday from RequesIT.\n\n#mac #macos #shortcuts #ittips #shorts", "tags": ["mac shortcuts", "macos", "spotlight", "force quit", "it tips"]}
+}
