@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Domain tip",
+  "hook": {"title": "Don't lose your domain name:", "accent": "3 quick checks", "sub": "Keep your website and email online."},
+  "points": [
+    {"tag": "Tip 1", "title": "Turn on", "accent": "auto-renew", "body": "An expired domain takes your website and email offline. Let it renew itself.", "visual": {"type": "button", "label": "Auto-renew: On"}},
+    {"tag": "Tip 2", "title": "Enable", "accent": "registrar lock", "body": "Also called transfer lock. It stops your domain being moved without you.", "visual": {"type": "checklist", "items": ["Transfer lock on", "2FA on your account", "Unique password"]}},
+    {"tag": "Tip 3", "title": "Keep your", "accent": "contact email live", "body": "", "visual": {"type": "phone", "side": "Renewal reminders go there. Use an address that isn't on that same domain."}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "Don't lose your domain name: 3 quick checks #shorts", "description": "Turn on auto-renew, enable registrar (transfer) lock and keep your registrar contact email on a different domain so you never miss a renewal.\n\nA new IT tip every weekday from RequesIT.\n\n#domains #website #ittips #smallbusiness #shorts", "tags": ["domain name", "domain renewal", "registrar lock", "website tips", "small business tips"]}
+}

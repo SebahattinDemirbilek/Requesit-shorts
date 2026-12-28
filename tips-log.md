@@ -16,3 +16,4 @@
 - 2026-12-23 — excel-shortcuts — 3 Excel shortcuts you'll use every day #shorts
 - 2026-12-24 — gmail-tricks — 3 hidden Gmail features you should use #shorts
 - 2026-12-25 — mac-shortcuts — 3 Mac shortcuts you'll use every day #shorts
+- 2026-12-28 — domain-safety — Don't lose your domain name: 3 quick checks #shorts
