@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Shopify tip",
+  "hook": {"title": "Before you launch on Shopify:", "accent": "test these 3", "sub": "Catch problems before your customers do."},
+  "points": [
+    {"tag": "Tip 1", "title": "Place a", "accent": "test order", "body": "Turn on test mode in Settings > Payments and run a fake order from start to finish.", "visual": {"type": "button", "label": "Complete test order"}},
+    {"tag": "Tip 2", "title": "Preview your", "accent": "order emails", "body": "In Settings > Notifications, check each email and send yourself a test.", "visual": {"type": "checklist", "items": ["Order confirmation", "Shipping confirmation", "Order refund"]}},
+    {"tag": "Tip 3", "title": "Keep it", "accent": "password protected", "body": "", "visual": {"type": "phone", "side": "Leave the password page on until launch day: Online Store > Preferences."}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "Launching a Shopify store? Test these 3 things first #shorts", "description": "Place a test order with test mode in Settings > Payments, preview your order notification emails and keep your password page on until launch day.\n\nA new IT tip every weekday from RequesIT.\n\n#shopify #ecommerce #webshop #smallbusiness #shorts", "tags": ["shopify tips", "shopify launch", "test order", "webshop tips", "ecommerce"]}
+}
