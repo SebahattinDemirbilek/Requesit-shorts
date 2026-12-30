@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "Microsoft 365 tip",
+  "hook": {"title": "3 Word shortcuts", "accent": "you'll use daily", "sub": "Format text faster in Microsoft Word on Windows."},
+  "points": [
+    {"tag": "Tip 1", "title": "Change", "accent": "text case", "body": "Select text and press it to cycle: lowercase, UPPERCASE, Capitalize Each Word.", "visual": {"type": "keys", "keys": ["Shift", "F3"]}},
+    {"tag": "Tip 2", "title": "Clear the", "accent": "formatting", "body": "Removes bold, colors and odd fonts from the selected text in one go.", "visual": {"type": "keys", "keys": ["Ctrl", "Space"]}},
+    {"tag": "Tip 3", "title": "Repeat your", "accent": "last action", "body": "Press F4 to do it again. On a laptop you may need Fn + F4.", "visual": {"type": "checklist", "items": ["Make text bold", "Insert a table row", "Apply a style", "Change a color"]}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "3 Microsoft Word shortcuts you'll use every day #shorts", "description": "Change text case with Shift+F3, clear formatting with Ctrl+Space and repeat your last action with F4 in Microsoft Word on Windows.\n\nA new IT tip every weekday from RequesIT.\n\n#microsoftword #microsoft365 #shortcuts #productivity #shorts", "tags": ["word shortcuts", "microsoft word", "microsoft 365", "keyboard shortcuts", "office tips"]}
+}
