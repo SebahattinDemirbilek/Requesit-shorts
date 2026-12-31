@@ -1,0 +1,12 @@
+{
+  "lang": "en",
+  "tag": "IT tip",
+  "hook": {"title": "New year, safer IT:", "accent": "3 quick checks", "sub": "Do these before you start working in January."},
+  "points": [
+    {"tag": "Tip 1", "title": "Install all", "accent": "pending updates", "body": "Update Windows or macOS, your browser, apps and website plugins. Then restart.", "visual": {"type": "button", "label": "Check for updates"}},
+    {"tag": "Tip 2", "title": "Remove old", "accent": "user access", "body": "Delete accounts of ex-staff and freelancers in every tool your business uses.", "visual": {"type": "checklist", "items": ["Microsoft 365 / Google", "Webshop admin", "Website login", "Change shared passwords"]}},
+    {"tag": "Tip 3", "title": "Test a", "accent": "backup restore", "body": "Restore one file from your backup. If that fails, your backup isn't working.", "visual": {"type": "phone", "side": "Pick one file, restore it to a new folder and open it."}}
+  ],
+  "cta": {"tag": "More tips?", "title": "Follow for", "accent": "daily IT tips", "sub": "A new tip every weekday.", "button": "Subscribe"},
+  "youtube": {"title": "New year IT checklist: 3 quick checks for your business #shorts", "description": "Start the year safely: install pending updates, remove access for ex-staff and freelancers, and test that you can restore a file from your backup.\n\nA new IT tip every weekday from RequesIT.\n\n#ittips #cybersecurity #smallbusiness #backup #shorts", "tags": ["it checklist", "new year", "cybersecurity", "backup", "small business it"]}
+}
