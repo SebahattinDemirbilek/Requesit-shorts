@@ -1,0 +1,63 @@
+{
+  "lang": "en",
+  "tag": "Shopify tip",
+  "hook": {
+    "title": "Better Shopify SEO",
+    "accent": "in 3 quick fixes",
+    "sub": "Do this on every product page."
+  },
+  "points": [
+    {
+      "tag": "Tip 1",
+      "title": "Write your own",
+      "accent": "Google snippet",
+      "body": "Under Search engine listing, add a clear page title and meta description.",
+      "visual": {
+        "type": "button",
+        "label": "Search engine listing"
+      }
+    },
+    {
+      "tag": "Tip 2",
+      "title": "Add image",
+      "accent": "alt text",
+      "body": "Click a product image and describe it. Helps Google Images and screen readers.",
+      "visual": {
+        "type": "phone",
+        "side": "Click a product image and describe it, e.g. \"Black leather wallet, front view\"."
+      }
+    },
+    {
+      "tag": "Tip 3",
+      "title": "Use short",
+      "accent": "URL handles",
+      "body": "Changing one? Keep \"Create a URL redirect\" ticked so old links keep working.",
+      "visual": {
+        "type": "checklist",
+        "items": [
+          "/products/black-wallet",
+          "Main keyword in handle",
+          "Redirect box ticked"
+        ]
+      }
+    }
+  ],
+  "cta": {
+    "tag": "More tips?",
+    "title": "Follow for",
+    "accent": "daily IT tips",
+    "sub": "A new tip every weekday.",
+    "button": "Subscribe"
+  },
+  "youtube": {
+    "title": "3 Shopify SEO fixes for every product page #shorts",
+    "description": "Write your own page title and meta description, add alt text to product images and keep URL handles short (with a redirect when you change one).\n\nA new IT tip every weekday from RequesIT.\n\n#shopify #shopifytips #seo #ecommerce #shorts",
+    "tags": [
+      "shopify",
+      "shopify seo",
+      "product page",
+      "ecommerce",
+      "seo tips"
+    ]
+  }
+}

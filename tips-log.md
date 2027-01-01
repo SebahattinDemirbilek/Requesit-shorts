@@ -20,3 +20,4 @@
 - 2026-12-29 — shopify-launch-tests — Launching a Shopify store? Test these 3 things first #shorts
 - 2026-12-30 — word-shortcuts — 3 Microsoft Word shortcuts you'll use every day #shorts
 - 2026-12-31 — new-year-it-cleanup — New year IT checklist: 3 quick checks for your business #shorts
+- 2027-01-01 — shopify-product-seo — 3 Shopify SEO fixes for every product page #shorts
